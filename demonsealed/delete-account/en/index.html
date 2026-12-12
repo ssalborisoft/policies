@@ -7,7 +7,7 @@
 <style>body{font-family:'Apple SD Gothic Neo','Hiragino Sans','Malgun Gothic',sans-serif;font-size:14px;line-height:1.7;color:#1a1a1a;max-width:860px;margin:0 auto;padding:20px 40px}
 h1{font-size:22px;border-bottom:2px solid #333;padding-bottom:10px}h2{font-size:17px;margin-top:28px;border-left:4px solid #555;padding-left:8px}h3{font-size:15px;margin-top:18px}
 table{border-collapse:collapse;width:100%;margin:10px 0;font-size:13px}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f0f0f0}
-nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padding:16px}table{font-size:12px}}</style>
+nav{margin-bottom:12px}nav a{margin-right:12px}.old{background:#fff4d6;border:1px solid #e0c060;padding:8px 12px;margin-bottom:12px}@media(max-width:600px){body{padding:16px}table{font-size:12px}}</style>
 </head>
 <body>
 <nav><a href="/policies/demonsealed/delete-account/">한국어</a><a href="/policies/demonsealed/delete-account/en/">English</a><a href="/policies/demonsealed/delete-account/ja/">日本語</a></nav>
@@ -28,12 +28,12 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <p>Email <a href="mailto:ssalborisoft@gmail.com">ssalborisoft@gmail.com</a> — you do not need to reinstall the app. Please include:</p>
 <ul>
 <li>Subject: Account deletion request</li>
-<li>The service you used to sign in (Apple, Google, or LINE) and that account&#39;s email address or display name</li>
+<li>The service you used to sign in (Apple, Google, Kakao, or LINE) and that account's email address or display name</li>
 <li>If you made purchases, a store order number (the Order ID from your Apple receipt, or the Google Play order number starting with &quot;GPA.&quot;)</li>
 </ul>
 <p>We will use this information to find your account on our servers and verify the request, then delete your account within 30 days of receiving it and confirm by email. If we cannot find your account with the information provided, we may ask for more. Information you send for verification is deleted once the request is complete.</p>
 <blockquote>
-<p>If you never signed in or made a purchase, we hold no personal data about you on our servers. Deleting the app also deletes everything stored on your device, so no request is needed.</p>
+<p>If you never signed in or made a purchase, we hold no personal data about you on our servers. Deleting the app also deletes everything stored on your device, so no request is needed. Usage statistics already sent (see &quot;Usage statistics&quot; below) are not linked to you and are deleted automatically within 1 year.</p>
 </blockquote>
 <h2>What is deleted</h2>
 <table>
@@ -43,8 +43,9 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <th>What happens</th>
 </tr>
 </thead>
-<tbody><tr>
-<td>On-device data: birth details, compatibility partners, diary, fortunes and memos, Kokuyo&#39;s progress</td>
+<tbody>
+<tr>
+<td>On-device data: birth details, compatibility partners, diary, fortunes and memos, Kokuyo's progress</td>
 <td>Deleted immediately when you delete in the app</td>
 </tr>
 <tr>
@@ -73,7 +74,8 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <th>Why</th>
 </tr>
 </thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>Purchase records (product, transaction ID, price, purchase/refund time)</td>
 <td>5 years</td>
 <td>Required payment-record retention. <strong>We remove your account ID, so the record no longer identifies you.</strong></td>
@@ -88,12 +90,24 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <td>Up to 7 days</td>
 <td>Daily backups are deleted automatically when their retention period ends</td>
 </tr>
+<tr>
+<td>Usage statistics and crash reports already sent to our analytics provider (PostHog)</td>
+<td>Up to 1 year</td>
+<td>They are stored under a random installation ID, not your account, so we cannot pick out your records. They are deleted automatically when their retention period ends</td>
+</tr>
 </tbody></table>
-<p>We do not currently use any usage-analytics tool, so there is no analytics data to delete.</p>
+<h2>Usage statistics</h2>
+<p>The app sends usage statistics (screens viewed, missions, fortunes asked, crashes, and an age range, gender, &quot;lacking element,&quot; and whether you entered a birth time, calculated on your device) to PostHog under a random ID created for each installation. They are not linked to your account, name, or email. They are <strong>on by default</strong>; you can turn them off at any time in <strong>Settings &gt; Privacy &gt; Send usage stats</strong>.</p>
+<ul>
+<li>When your server account is deleted in the app, the app also starts a new random ID, so later statistics (if still on) are not connected to earlier ones. Reinstalling the app does the same.</li>
+<li>Statistics sent before deletion stay with PostHog, not linked to you, for up to 1 year and are then deleted automatically.</li>
+<li>To stop further usage records, turn the setting off. The app still contacts PostHog to receive test settings (see Section 1.5 of the Privacy Policy) until you delete the app; deleting the app stops all contact.</li>
+</ul>
+<p>See Section 1.5 of our <a href="https://ssalborisoft.net/policies/demonsealed/privacy/en/">Privacy Policy</a> for the full list.</p>
 <h2>Good to know</h2>
 <ul>
 <li>Deleting your account does not uninstall the app. There is no subscription to cancel.</li>
-<li>Your Apple, Google, or LINE account itself is not deleted.</li>
+<li>Your Apple, Google, Kakao, or LINE account itself is not deleted.</li>
 <li>If you start again later with the same sign-in, you will begin with a new account.</li>
 <li>See our <a href="https://ssalborisoft.net/policies/demonsealed/privacy/en/">Privacy Policy</a> for details.</li>
 </ul>

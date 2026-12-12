@@ -7,23 +7,25 @@
 <style>body{font-family:'Apple SD Gothic Neo','Hiragino Sans','Malgun Gothic',sans-serif;font-size:14px;line-height:1.7;color:#1a1a1a;max-width:860px;margin:0 auto;padding:20px 40px}
 h1{font-size:22px;border-bottom:2px solid #333;padding-bottom:10px}h2{font-size:17px;margin-top:28px;border-left:4px solid #555;padding-left:8px}h3{font-size:15px;margin-top:18px}
 table{border-collapse:collapse;width:100%;margin:10px 0;font-size:13px}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f0f0f0}
-nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padding:16px}table{font-size:12px}}</style>
+nav{margin-bottom:12px}nav a{margin-right:12px}.old{background:#fff4d6;border:1px solid #e0c060;padding:8px 12px;margin-bottom:12px}@media(max-width:600px){body{padding:16px}table{font-size:12px}}</style>
 </head>
 <body>
-<nav><a href="/policies/demonsealed/privacy/">한국어</a><a href="/policies/demonsealed/privacy/en/">English</a><a href="/policies/demonsealed/privacy/ja/">日本語</a></nav>
+<nav><a href="/policies/demonsealed/privacy/">한국어</a><a href="/policies/demonsealed/privacy/en/">English</a><a href="/policies/demonsealed/privacy/ja/">日本語</a><a href="/policies/demonsealed/privacy/fr/">Français</a></nav>
 <h1>黒曜 プライバシーポリシー</h1>
-<p>制定日：2026年12月2日
-最終改定日：2026年12月2日</p>
+<p>制定日：2026年12月2日<br>
+最終改定日（公表日）：2026年12月12日<br>
+施行日：2027年1月11日（2026年12月12日以降に初めて本アプリの利用を開始する方には、利用開始時から適用します。11.をご覧ください）<br>
+改定前のポリシー（2026年12月2日施行）：<a href="https://ssalborisoft.net/policies/demonsealed/privacy/ja/2026-12-02/">https://ssalborisoft.net/policies/demonsealed/privacy/ja/2026-12-02/</a></p>
 <p>サルボリソフト（以下「当社」）は、スマートフォン向けアプリ「黒曜」（以下「本アプリ」）における利用者の個人情報を、以下のとおり取り扱います。</p>
 <h2>1. 事業者の名称・住所・代表者</h2>
 <ul>
 <li>名称：サルボリソフト（SsalboriSoft）</li>
-<li>住所：請求があった場合には遅滞なく開示いたします。</li>
+<li>住所：大韓民国（詳細な住所は、請求があった場合には遅滞なく開示いたします。）</li>
 <li>代表者：チョ・ハンドク</li>
 </ul>
 <h2>2. 取得する情報と取得方法</h2>
 <h3>2-1. 端末内にのみ保存し、当社が取得しない情報</h3>
-<p>次の情報は利用者の端末内でのみ処理され、当社のサーバーには送信されません。端末内ではAES-256-GCMで暗号化し、暗号鍵は端末の安全な保存領域（iOSのキーチェーン、AndroidのKeystore）に保管します。</p>
+<p>次の情報は利用者の端末内でのみ処理され、当社のサーバーには送信されません（ただし、2-5の利用統計では、年代・性別などの区分に置き換えた情報のみを送信します）。端末内ではAES-256-GCMで暗号化し、暗号鍵は端末の安全な保存領域（iOSのキーチェーン、AndroidのKeystore）に保管します。</p>
 <ul>
 <li>占いのための入力情報：生年月日（新暦・旧暦、閏月の有無）、出生時刻（任意）、性別、出生地</li>
 <li>相性相手の情報：ニックネーム、生年月日、出生時刻、性別、出生地</li>
@@ -41,7 +43,8 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <th>取得方法</th>
 </tr>
 </thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>アカウント識別子</td>
 <td>無作為に生成したアカウントID、作成・ログイン日時</td>
 <td>自動生成</td>
@@ -90,7 +93,8 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <th>取得する情報</th>
 </tr>
 </thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>Apple</td>
 <td>Appleのユーザー識別子、メールアドレス（「メールを非公開」を選択した場合はAppleが発行する転送用アドレス）、氏名（初回のみ・共有された場合）</td>
 </tr>
@@ -106,12 +110,47 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <p>各サービスのパスワードは取得しません。</p>
 <h3>2-4. アプリの更新確認</h3>
 <p>本アプリは起動時に、アプリ配信サービス（Expo）に更新の有無を確認します。その際、端末のOS（iOS・Android）、アプリの実行環境のバージョン、更新確認用の無作為の値、IPアドレスが送信されます。当社はこれらの情報で利用者を識別しません。</p>
-<h3>2-5. 利用状況の分析</h3>
-<p>当社は現在、利用状況の分析ツールを使用していません。今後導入する場合は、取得する項目と停止方法を事前に本ポリシーに記載してお知らせします。</p>
+<h3>2-5. 利用状況の分析（利用統計）</h3>
+<p>本アプリは、アプリの改善と不具合の把握のため、分析サービス「PostHog」（PostHog, Inc.、米国）を利用し、次の情報をPostHogの米国のサーバーに送信します。</p>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>項目</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>識別子</td>
+<td>本アプリのインストールごとに無作為に生成される識別子（匿名ID）。当社はこの識別子を、サーバー上のアカウントID、氏名、メールアドレス等と結び付けません。サーバー上のアカウントがある状態でアカウントを削除した場合、およびアプリを再インストールした場合は、新しい識別子に切り替わります</td>
+</tr>
+<tr>
+<td>利用状況</td>
+<td>表示した画面、主なボタンの操作、ミッションの達成、選んだ占いの種類・テーマ、黒曜のお世話の状態、精髄の使用量・残高、日記を書いたこと（文字数は「1〜20字」などの区分のみ）、通知から開いたこと、アプリの起動・終了・インストール・更新、アプリ内で発生したエラーの情報</td>
+</tr>
+<tr>
+<td>属性</td>
+<td>入力された生年月日の年代（「20〜24歳」などの区分）、性別、命式で不足している五行（一つ）、出生時刻の入力の有無、利用開始日、利用開始からの日数、ログインしているかどうか（ログインに使ったサービスやアカウントは含みません）、比較テストの区分</td>
+</tr>
+<tr>
+<td>端末情報</td>
+<td>端末の製造元・機種名、OSの種類・バージョン、アプリのバージョン、画面サイズ、言語設定、タイムゾーン</td>
+</tr>
+<tr>
+<td>通信に伴う情報</td>
+<td>IPアドレス（PostHogが国・地域の推定に使用します）</td>
+</tr>
+</tbody></table>
+<ul>
+<li>生年月日・出生時刻・出生地そのもの、日記の本文、相性相手の情報、お悩み手紙の内容、氏名、メールアドレスは送信しません。</li>
+<li>画面の録画（セッションリプレイ）は行いません。広告や、他社のアプリ・ウェブサイトをまたいだ追跡には使用しません。</li>
+<li>PostHogからは、アプリ内イベントの設定や、ミッション報酬などの比較テストの区分を受け取ります。比較テストにより、利用者によって無償精髄の付与量などの条件が異なる場合があります。</li>
+<li><strong>送信を止める方法</strong>：「設定」＞「プライバシー」＞「利用統計を送る」をオフにすると、以後、上記の利用状況の記録は送信されません。ただし、アプリ内イベントの設定などを受け取るための通信は引き続き行われ、その際に匿名ID、上記の属性および端末情報が送信されます。初回起動から設定をオフにするまでの間は、利用状況の記録が送信されます。</li>
+</ul>
 <h3>2-6. 取得しない情報</h3>
 <ul>
 <li>広告識別子（IDFA、広告ID）は使用せず、広告SDKはありません。</li>
-<li>位置情報、連絡先、カメラ、マイクは使用しません。</li>
+<li>端末の精密な位置情報（GPS等）、連絡先、カメラ、マイクは使用しません（IPアドレスによる国・地域の推定は2-5のとおりです）。</li>
 <li>写真ライブラリは、占いメモ画像を<strong>保存するためだけに</strong>使用し（追加のみの権限）、写真を読み取りません。</li>
 <li>通知は端末内で予約するローカル通知であり、プッシュトークンを当社に送信しません。</li>
 </ul>
@@ -122,6 +161,7 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <li>不正利用の防止、セキュリティの確保、障害対応</li>
 <li>不具合の修正、アプリの更新の配信</li>
 <li>法令に基づく記録の保存および義務の履行</li>
+<li>利用状況の分析によるサービスの改善、不具合の把握、アプリ内イベントの設定の配信および比較テストの実施（2-5）</li>
 </ol>
 <p>当社は、利用目的の達成に必要な範囲を超えて個人情報を取り扱いません。</p>
 <h2>4. 第三者提供</h2>
@@ -130,7 +170,7 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <li>法令に基づく場合</li>
 <li>人の生命、身体または財産の保護のために必要がある場合であって、本人の同意を得ることが困難であるとき</li>
 <li>国の機関等の法令の定める事務への協力が必要な場合</li>
-<li>利用目的の達成に必要な範囲内で個人データの取扱いを委託する場合（第5条）</li>
+<li>利用目的の達成に必要な範囲内で個人データの取扱いを委託する場合（下記5.）</li>
 </ul>
 <h2>5. 取扱いの委託および外国にある第三者への提供</h2>
 <p>当社は韓国の事業者であり、本アプリの提供のため、次の事業者に個人データの取扱いを委託しています。当社は委託先と契約を締結し、必要かつ適切な監督を行います。</p>
@@ -143,7 +183,8 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <th>当該国の個人情報保護制度</th>
 </tr>
 </thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>Supabase, Inc.</td>
 <td>サーバー・データベースの運用、認証</td>
 <td>米国（データの保存場所は大韓民国・ソウル。運用・障害対応のため米国等から接続されることがあります）</td>
@@ -167,17 +208,23 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <td>米国</td>
 <td>下記参照</td>
 </tr>
+<tr>
+<td>PostHog, Inc.</td>
+<td>利用状況の分析、アプリ内イベントの設定の配信（2-5）</td>
+<td>米国</td>
+<td>下記参照</td>
+</tr>
 </tbody></table>
 <p>Apps in Toss（韓国で提供されるTossミニアプリ）での決済は、Toss（株式会社ビバリパブリカ）およびApple・Googleが利用者との間で直接処理し、当社はTossから注文番号と決済状態のみを受け取ります。当社はTossログインを利用しないため、Tossの会員情報（氏名・連絡先等）は受け取りません。</p>
-<p>当社自身および当社が保有する個人データは大韓民国に所在します。</p>
+<p>当社は大韓民国に所在し、当社のサーバー（Supabase）のデータは大韓民国に保存されます。上記の米国の委託先が取り扱う情報は、主に米国で保存されます。</p>
 <ul>
 <li><strong>大韓民国</strong>：個人情報保護法（개인정보 보호법）があり、個人情報保護委員会が監督しています。日本の個人情報保護委員会による、日本と同等の水準にあると認められる国としての指定はありません。</li>
 <li><strong>米国</strong>：連邦レベルの包括的な個人情報保護法はなく、州法（カリフォルニア州消費者プライバシー法等）および分野別の法律があります。</li>
 <li>個人情報保護委員会の「外国における個人情報の保護に関する制度等の調査」も参考としてください。</li>
 </ul>
 <p>当社は、個人情報保護法第28条第1項に基づき、上記委託先がOECDプライバシーガイドラインの8原則に沿った措置を講ずる体制を契約等により確保しています（同法施行規則第16条）。利用者の求めに応じ、当該措置の概要等を情報提供します。</p>
-<h2>6. 外部送信について（電気通信事業法第27条の12）</h2>
-<p>本アプリは、利用者の端末から次の外部の事業者に情報を送信します。</p>
+<h2>6. 外部送信について</h2>
+<p>本アプリは、利用者の端末から次の外部の事業者に情報を送信します（電気通信事業法第27条の12に定める外部送信規律の趣旨に沿って公表します）。</p>
 <table>
 <thead>
 <tr>
@@ -187,7 +234,8 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <th>停止方法</th>
 </tr>
 </thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>650 Industries, Inc.（Expo）</td>
 <td>2-4に記載の情報</td>
 <td>アプリの更新の確認・配信</td>
@@ -211,6 +259,12 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <td>ログイン（任意）</td>
 <td>ログインしない場合は送信されません</td>
 </tr>
+<tr>
+<td>PostHog, Inc.</td>
+<td>2-5に記載の情報（匿名ID、利用状況、属性、端末情報、IPアドレス）</td>
+<td>利用状況の分析・改善、不具合の把握、アプリ内イベントの設定の配信、比較テスト</td>
+<td>「設定」＞「プライバシー」＞「利用統計を送る」をオフにすると、利用状況の記録は送信されません（設定を受け取るための通信は続き、その際に匿名ID・属性・端末情報が送信されます）</td>
+</tr>
 </tbody></table>
 <h2>7. 保存期間</h2>
 <table>
@@ -220,7 +274,8 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <th>保存期間</th>
 </tr>
 </thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>アカウント、精髄の履歴、Appleのトークン</td>
 <td>アカウント削除まで</td>
 </tr>
@@ -231,6 +286,10 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <tr>
 <td>アクセスログ</td>
 <td>7日間（経過後に自動消去）</td>
+</tr>
+<tr>
+<td>利用統計（2-5）</td>
+<td>収集から最長1年（経過後にPostHogで自動消去）</td>
 </tr>
 <tr>
 <td>サーバーのバックアップ</td>
@@ -248,26 +307,34 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <li>人的安全管理措置：取扱者への教育</li>
 <li>物理的安全管理措置：個人データを扱う機器の管理</li>
 <li>技術的安全管理措置：端末内データの暗号化、通信の暗号化（HTTPS）、データベースの行単位のアクセス制御、管理者鍵をアプリに含めないこと、決済通知の認証</li>
-<li>外的環境の把握：個人データは大韓民国（当社・Supabaseのサーバー）および米国（RevenueCat、Expo、Google）で取り扱われます。各国の制度は第5条のとおりです。</li>
+<li>外的環境の把握：個人データは大韓民国（当社・Supabaseのサーバー）および米国（RevenueCat、Expo、Google、PostHog）で取り扱われます。各国の制度は上記5.のとおりです。</li>
 </ul>
 <h2>9. 開示等の請求</h2>
 <ol>
 <li>利用者は、当社が保有する個人データについて、利用目的の通知、開示（第三者提供記録を含みます）、訂正・追加・削除、利用停止・消去、第三者提供の停止を請求できます。</li>
-<li>アプリ内でできること：<ul>
+<li>アプリ内でできること：
+<ul>
 <li>出生情報の変更：「設定」＞「出生情報」（初回無料、2回目以降は精髄300個）</li>
 <li>アカウント削除：「設定」＞「アカウント削除」（設定画面の一番下）、またはアプリを削除済みの場合は <a href="https://ssalborisoft.net/policies/demonsealed/delete-account/ja/">https://ssalborisoft.net/policies/demonsealed/delete-account/ja/</a> の案内に従って申請</li>
-</ul>
-</li>
+<li>利用統計の送信停止：「設定」＞「プライバシー」＞「利用統計を送る」をオフ（2-5）</li>
+</ul></li>
 <li>その他の請求は <a href="mailto:ssalborisoft@gmail.com">ssalborisoft@gmail.com</a> までご連絡ください。サーバー上のアカウントには氏名がないため、本人確認として、ログインに使ったサービスとそのメールアドレスまたは表示名、ストアの注文番号等をお伺いすることがあります。手数料はいただきません。</li>
 <li>法令により保存が義務付けられている購入記録は、請求があっても保存期間中は消去できない場合があります。</li>
+<li>利用統計（2-5）は匿名IDのみで記録し、アカウントや氏名と結び付けていないため、当社が請求者ご本人のデータを特定できない場合があります。この場合も、保存期間の経過後に自動的に消去されます。</li>
 </ol>
 <h2>10. 年齢について</h2>
-<p>本アプリは満14歳未満の方はご利用いただけません。初回起動時に入力された生年月日により満14歳未満と判明した場合は利用を停止し、その生年月日は保存しません。未成年の方は保護者の同意を得てご利用ください。</p>
+<p>本アプリは、満14歳未満の方がご本人で直接利用することはできません。未成年の方は保護者の同意を得てご利用ください。</p>
+<ul>
+<li>初回起動時に満14歳未満の生年月日が入力された場合、アプリはどなたの生年月日かをお尋ねします。ご本人の生年月日である場合は利用を停止します。その生年月日は、満14歳になる日に制限を解除するため<strong>端末内にのみ</strong>保存し、当社には送信しません。アプリを削除すると併せて消去されます。</li>
+<li>保護者（親権者等の法定代理人）の方は、ご自身が養育するお子様の生年月日を入力し、お子様の命式で本アプリを利用できます。この場合の利用者は保護者です。入力されたお子様の生年月日時・性別・出生地および保護者である旨の回答の記録は、他の命式入力情報と同じく端末内にのみ暗号化して保存し、当社には送信しません。</li>
+<li>満14歳未満の方が直接利用したことが判明した場合、当社は当社が保有するその方の情報を遅滞なく削除します。お心当たりの場合は <a href="mailto:ssalborisoft@gmail.com">ssalborisoft@gmail.com</a> までご連絡ください。</li>
+</ul>
 <h2>11. 改定</h2>
 <p>本ポリシーを変更する場合は、本アプリおよび <a href="https://ssalborisoft.net/policies/demonsealed/privacy/ja/">https://ssalborisoft.net/policies/demonsealed/privacy/ja/</a> で事前に告知します。利用目的の変更など重要な変更は、法令に従い必要に応じて同意を取得します。</p>
+<p>今回の改定（2026年12月12日公表）は利用統計（2-5）の追加を含む重要な変更であるため、公表から30日後の2027年1月11日に施行します。ただし、2026年12月12日以降に初めて本アプリの利用を開始する方には、利用開始時から本ポリシーを適用します。2026年12月12日より前に利用を開始した方には、2027年1月10日までは改定前のポリシー（2026年12月2日施行、<a href="https://ssalborisoft.net/policies/demonsealed/privacy/ja/2026-12-02/">https://ssalborisoft.net/policies/demonsealed/privacy/ja/2026-12-02/</a>）を適用します。</p>
 <h2>12. お問い合わせ窓口</h2>
-<p>サルボリソフト 個人情報お問い合わせ窓口
-メール：<a href="mailto:ssalborisoft@gmail.com">ssalborisoft@gmail.com</a>
+<p>サルボリソフト 個人情報お問い合わせ窓口<br>
+メール：<a href="mailto:ssalborisoft@gmail.com">ssalborisoft@gmail.com</a><br>
 個人情報取扱責任者：チョ・ハンドク（代表者）</p>
 
 </body>

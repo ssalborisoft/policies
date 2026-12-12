@@ -7,33 +7,33 @@
 <style>body{font-family:'Apple SD Gothic Neo','Hiragino Sans','Malgun Gothic',sans-serif;font-size:14px;line-height:1.7;color:#1a1a1a;max-width:860px;margin:0 auto;padding:20px 40px}
 h1{font-size:22px;border-bottom:2px solid #333;padding-bottom:10px}h2{font-size:17px;margin-top:28px;border-left:4px solid #555;padding-left:8px}h3{font-size:15px;margin-top:18px}
 table{border-collapse:collapse;width:100%;margin:10px 0;font-size:13px}th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f0f0f0}
-nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padding:16px}table{font-size:12px}}</style>
+nav{margin-bottom:12px}nav a{margin-right:12px}.old{background:#fff4d6;border:1px solid #e0c060;padding:8px 12px;margin-bottom:12px}@media(max-width:600px){body{padding:16px}table{font-size:12px}}</style>
 </head>
 <body>
-<nav><a href="/policies/demonsealed/privacy/">한국어</a><a href="/policies/demonsealed/privacy/en/">English</a><a href="/policies/demonsealed/privacy/ja/">日本語</a></nav>
+<nav><a href="/policies/demonsealed/privacy/">한국어</a><a href="/policies/demonsealed/privacy/en/">English</a><a href="/policies/demonsealed/privacy/ja/">日本語</a><a href="/policies/demonsealed/privacy/fr/">Français</a></nav>
 <h1>Kokuyo Privacy Policy</h1>
-<p><strong>Effective date:</strong> December 2, 2026  <strong>Last updated:</strong> December 2, 2026</p>
-<p>This Privacy Policy explains how SsalboriSoft (&quot;we,&quot; &quot;us&quot;) handles personal information in the Kokuyo mobile app (the &quot;App&quot;).</p>
+<p><strong>Effective date:</strong> January 11, 2027  <strong>Posted:</strong> December 12, 2026. If you start using the App for the first time on or after December 12, 2026, this policy applies to you from the time you start. If you started before December 12, 2026, the <a href="https://ssalborisoft.net/policies/demonsealed/privacy/en/2026-12-02/">previous policy</a> (effective December 2, 2026) continues to apply to you until January 10, 2027 (see Section 10).</p>
+<p>This Privacy Policy explains how SsalboriSoft (&quot;we,&quot; &quot;us&quot;) handles personal information in the Kokuyo mobile app (the &quot;App&quot;). A French version is available at <a href="https://ssalborisoft.net/policies/demonsealed/privacy/fr/">https://ssalborisoft.net/policies/demonsealed/privacy/fr/</a>.</p>
 <h2>The short version</h2>
 <ul>
-<li><strong>Your birth details (date, time, gender, birthplace), your diary, and any compatibility-partner details stay on your device, encrypted. We never receive them.</strong></li>
+<li><strong>Your birth details (date, time, birthplace), your diary, and any compatibility-partner details stay on your device, encrypted. We never receive them.</strong></li>
 <li>You can use the App without signing in. Our servers hold only an anonymous account ID, your purchase records, and — if you choose to link one — basic sign-in details.</li>
+<li><strong>The App uses a usage-analytics tool (PostHog).</strong> It is <strong>on by default</strong>, and you can turn it off at any time in <strong>Settings &gt; Privacy &gt; Send usage stats</strong>. It records how the App is used (screens, button taps, missions, fortunes asked, crashes) under a random ID created for each installation, plus an age range, gender, &quot;lacking element,&quot; and whether you entered a birth time, all derived on your device. It is not linked to your account, name, or email, and it never receives your birth date, time, or place or your diary text. See Section 1.5.</li>
 <li><strong>We do not sell or share your personal information</strong> for cross-context behavioral advertising, and the App has no ads.</li>
-<li>We do not currently use any usage-analytics tool.</li>
-<li>The App is not for anyone under 14.</li>
+<li>Children under 14 may not use the App themselves. A parent or guardian may enter a child's birth date and use the App.</li>
 </ul>
 <h2>1. Information we collect</h2>
 <h3>1.1 Information stored only on your device (we do not collect it)</h3>
-<p>These are processed only on your device, encrypted with AES-256-GCM, with the key kept in the iOS Keychain or Android Keystore. They are not sent to our servers.</p>
+<p>These are processed only on your device, encrypted with AES-256-GCM, with the key kept in the iOS Keychain or Android Keystore. They are not sent to our servers or to any service provider. (The only exception is the general values described in Section 1.5 — age range, gender, lacking element, and whether you entered a birth time — which the App derives on your device and sends to our analytics provider while usage statistics are on.)</p>
 <ul>
 <li>Your birth details: date of birth (solar or lunar calendar), time of birth (optional), gender, birthplace</li>
 <li>Compatibility partners: nickname, birth date and time, gender, birthplace</li>
-<li>Diary entries, fortunes and memos you received, Kokuyo&#39;s care progress, your free-essence balance, a local copy of your purchased-essence balance, notification settings</li>
+<li>Diary entries, fortunes and memos you received, Kokuyo's care progress, your free-essence balance, a local copy of your purchased-essence balance, notification settings</li>
 <li>&quot;Worry letters&quot;: you choose a question from a fixed list, and the reply is pre-written in the App. You do not type free text.</li>
 </ul>
 <p>Deleting the App or your account erases this information. Because we cannot access it, we cannot recover it for you. If we ever start storing any of it on our servers, we will update this policy first.</p>
 <h3>1.2 Information on our servers</h3>
-<p>A server account is created only when you <strong>sign in, make a purchase, or restore purchases</strong>. If you do none of these, we hold no personal information about you on our servers.</p>
+<p>A server account is created only when you <strong>sign in, make a purchase, or restore purchases</strong>. If you do none of these, we hold no personal information about you on our servers. (Usage statistics, if on, are held by our analytics provider — see Section 1.5.)</p>
 <table>
 <thead>
 <tr>
@@ -42,7 +42,8 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <th>Why</th>
 </tr>
 </thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>Account identifier</td>
 <td>Random account ID, creation and sign-in timestamps</td>
 <td>Identify your account and deliver purchased essence</td>
@@ -91,9 +92,10 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <th>What we receive</th>
 </tr>
 </thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>Apple</td>
-<td>Apple user ID; email address (or Apple&#39;s private relay address if you choose &quot;Hide My Email&quot;); your name the first time, if you share it</td>
+<td>Apple user ID; email address (or Apple's private relay address if you choose &quot;Hide My Email&quot;); your name the first time, if you share it</td>
 </tr>
 <tr>
 <td>Google</td>
@@ -110,18 +112,55 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 </tbody></table>
 <p>We never receive your password for these services.</p>
 <h3>1.4 App update checks</h3>
-<p>When the App starts, it checks with our app-delivery provider (Expo) whether an update is available. This sends your device&#39;s operating system (iOS or Android), the App&#39;s runtime version, a random value used for update checks, and your IP address. We do not use this to identify you.</p>
-<h3>1.5 Usage analytics</h3>
-<p>We do not currently use any usage-analytics tool. If we add one, we will first update this policy to describe what is collected and how to turn it off.</p>
+<p>When the App starts, it checks with our app-delivery provider (Expo) whether an update is available. This sends your device's operating system (iOS or Android), the App's runtime version, a random value used for update checks, and your IP address. We do not use this to identify you.</p>
+<h3>1.5 Usage analytics (PostHog)</h3>
+<p>We use PostHog, Inc. (data stored in PostHog's United States cloud region) to see how the App is used as a whole, find and fix problems, and test changes.</p>
+<p><strong>On by default — how to turn it off.</strong> Usage statistics are on when you first install the App. You can turn them off, and back on, at any time in <strong>Settings &gt; Privacy &gt; Send usage stats</strong>. When you turn them off, the App sends one last event recording that statistics were turned off and then stops sending usage events, app activity, and crash reports. However, the App still contacts PostHog to receive the test settings described below; each such request includes the random ID, the profile values listed below, basic device information (such as App version and operating system), and your IP address. It does not record what you do in the App. Deleting the App stops all contact with PostHog.</p>
+<p><strong>The ID used.</strong> On first launch, the PostHog software in the App creates a random ID that is stored on your device. It is not your account ID: we do not link it to your server account, your sign-in service, your email address, or your store purchases. Deleting your server account in the App, or reinstalling the App, starts a new random ID.</p>
+<p><strong>What is sent while usage statistics are on:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>App activity</td>
+<td>App installed, updated, opened, or sent to the background; screens viewed; taps on selected buttons; intro steps viewed and completed; when you submit birth details: solar or lunar calendar, whether you entered a birth time, and your age range; missions completed; diary written (which day, reward, and a length range such as &quot;21–100 characters&quot; — never the text); essence harvested; food bought for Kokuyo; fortunes asked, re-read, or not affordable (type, topic, price in essence); notification permission answer, notifications opened and scheduled; recommendations shown and tapped; event rewards claimed; fortune-memo images shared or saved; a once-a-day snapshot of in-app status (essence balance, Kokuyo's condition, days since you last opened the App)</td>
+</tr>
+<tr>
+<td>Values attached to events</td>
+<td>Days since you started, whether you are signed in (yes/no), experiment group, Kokuyo's mood, current promotion settings; and, added automatically by the PostHog software, App version, device type and model, operating system and version, language, time zone, and screen size</td>
+</tr>
+<tr>
+<td>Profile values</td>
+<td>Age range (under 14, 14–16, 17–19, 20–24, 25–29, 30+), gender (male/female), &quot;lacking element&quot; of your chart (wood, fire, earth, metal, or water), whether you entered a birth time, and the date you first opened the App. These are calculated on your device from your birth details; the birth details themselves are never sent</td>
+</tr>
+<tr>
+<td>Crash reports</td>
+<td>Errors the App did not handle: error message, technical trace, App version, and device information</td>
+</tr>
+<tr>
+<td>IP address</td>
+<td>PostHog receives your IP address when the App connects and may use it to estimate an approximate location (country, region, city). We do not use it to find your precise location or to identify you</td>
+</tr>
+</tbody></table>
+<p><strong>Never sent:</strong> birth date, time, or place; diary text; compatibility-partner information; your name, email, or account ID; advertising IDs. Session recording is off, and the App does not automatically record every tap or anything you type.</p>
+<p><strong>Test settings.</strong> The App also asks PostHog, using the random ID, which version of certain settings to use — for example, to compare different mission rewards or to switch an in-app event on or off. Experiment groups are assigned at random, not based on your characteristics, and they never change the price of a purchase.</p>
+<p><strong>How we use it.</strong> Only to produce overall statistics (for example, how many people finish the intro or complete missions), to fix crashes, and to decide on game balance and content. We do not use it for advertising, we do not sell it, and we do not use it to make decisions about you individually. The random ID is used only to support the internal operations of the App (to maintain and analyze how it works, fix errors, and run tests), never to contact anyone.</p>
+<p><strong>Profiling and location (Quebec notice).</strong> This analytics technology can analyze how the App is used on a device and can estimate an approximate location from the IP address. You can deactivate it at any time with the setting above.</p>
+<p><strong>Retention.</strong> PostHog keeps analytics events for up to 1 year, after which they are deleted automatically.</p>
 <h3>1.6 What we do not collect</h3>
 <ul>
-<li>No advertising identifiers (IDFA / Android Advertising ID) and no ad SDKs. We do not track you across other companies&#39; apps or websites.</li>
+<li>No advertising identifiers (IDFA / Android Advertising ID) and no ad SDKs. We do not track you across other companies' apps or websites.</li>
 <li>No precise location, contacts, camera, or microphone.</li>
 <li>Photo library access is <strong>add-only</strong>, used solely to save fortune-memo images you choose to save. We do not read your photos.</li>
 <li>Notifications are scheduled locally on your device; no push token is sent to us.</li>
 </ul>
 <h2>2. How we use information</h2>
-<p>To provide the App and deliver purchases; to handle refunds, chargebacks, and support; to keep the App secure and prevent abuse; to fix bugs and deliver updates; and to comply with legal obligations. We do not use your information for advertising or to make decisions that produce legal or similarly significant effects about you.</p>
+<p>To provide the App and deliver purchases; to handle refunds, chargebacks, and support; to keep the App secure and prevent abuse; to fix bugs and deliver updates; to produce usage statistics and run tests while usage statistics are on (Section 1.5); and to comply with legal obligations. We do not use your information for advertising or to make decisions that produce legal or similarly significant effects about you.</p>
 <h2>3. Who we disclose information to</h2>
 <p>We disclose personal information only to service providers who process it on our behalf under contract, and as required by law:</p>
 <table>
@@ -133,7 +172,8 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <th>Privacy contact</th>
 </tr>
 </thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>Supabase, Inc.</td>
 <td>Servers, database, authentication</td>
 <td>Data stored in Seoul, South Korea; may be accessed from the United States or other Supabase locations for operations and support</td>
@@ -152,6 +192,12 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <td><a href="https://expo.dev/privacy">https://expo.dev/privacy</a></td>
 </tr>
 <tr>
+<td>PostHog, Inc.</td>
+<td>Usage statistics, crash reports, test settings (Section 1.5)</td>
+<td>United States (PostHog's U.S. cloud region); PostHog staff in other countries, including the United Kingdom, may access it for operations and support</td>
+<td><a href="mailto:privacy@posthog.com">privacy@posthog.com</a></td>
+</tr>
+<tr>
 <td>Google LLC</td>
 <td>Support email (Gmail)</td>
 <td>United States and other Google locations</td>
@@ -161,9 +207,9 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <p>Apple and Google process your payments as independent businesses under their own terms and privacy policies. Apple, Google, Kakao, and LINE sign-in are services you choose to use.</p>
 <p>In Apps in Toss (a Toss mini-app available in Korea), payments are processed directly between you and Toss (Viva Republica, Inc.) together with Apple or Google; we receive only the order number and payment status from Toss. We do not use Toss sign-in, so we do not receive your Toss member information (such as your name or contact details).</p>
 <p>We may also disclose information if required by law or legal process, to protect rights and safety, or as part of a merger or acquisition (with notice to you).</p>
-<p><strong>We do not sell personal information, and we do not &quot;share&quot; it for cross-context behavioral advertising</strong> as those terms are defined under California law. We have not done so in the past 12 months. We do not use or disclose sensitive personal information for purposes that would give you a right to limit it under California law.</p>
+<p><strong>We do not sell personal information, and we do not &quot;share&quot; it for cross-context behavioral advertising</strong> as those terms are defined under California law, and we do not use it for targeted advertising as defined in other U.S. state privacy laws. PostHog processes analytics data only on our behalf as our service provider (processor). We have not sold or shared personal information in the past 12 months. We do not use or disclose sensitive personal information for purposes that would give you a right to limit it under California law.</p>
 <h2>4. International transfers</h2>
-<p>We are based in South Korea, and our service providers operate in South Korea and the United States. Your information may be processed outside your province, state, or country, where it may be accessible to courts and authorities under local law. We protect it through contracts with our providers.</p>
+<p>We are based in South Korea, and our service providers (Section 3) operate in South Korea, the United States, and, for PostHog support access, the United Kingdom. Your information — including, if you live in Quebec, information communicated outside Quebec — may be processed outside your province, state, or country, where it may be accessible to courts, law enforcement, and national security authorities under local law. We protect it through contracts with our providers.</p>
 <h2>5. How long we keep information</h2>
 <table>
 <thead>
@@ -172,7 +218,8 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <th>Retention</th>
 </tr>
 </thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>Account, ledger, Apple token</td>
 <td>Until you delete your account</td>
 </tr>
@@ -185,6 +232,10 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 <td>7 days, then deleted automatically</td>
 </tr>
 <tr>
+<td>Usage statistics and crash reports (PostHog)</td>
+<td>Up to 1 year, then deleted automatically. Deleting your account or the App does not delete events already sent, because they are not linked to your account (see Section 6)</td>
+</tr>
+<tr>
 <td>Server backups</td>
 <td>Daily backups are kept for up to 7 days, so deleted data may remain in backups for up to 7 days</td>
 </tr>
@@ -194,21 +245,31 @@ nav{margin-bottom:12px}nav a{margin-right:12px}@media(max-width:600px){body{padd
 </tr>
 </tbody></table>
 <h2>6. Your rights and choices</h2>
-<p><strong>Everyone:</strong> You can view and correct your birth details in Settings (first change free), and delete your account in <strong>Settings &gt; Delete account (at the bottom of Settings)</strong> or by following the instructions at <a href="https://ssalborisoft.net/policies/demonsealed/delete-account/en/">https://ssalborisoft.net/policies/demonsealed/delete-account/en/</a>. For anything else, email <a href="mailto:ssalborisoft@gmail.com">ssalborisoft@gmail.com</a>.</p>
+<p><strong>Everyone:</strong> You can view and correct your birth details in Settings (first change free); turn usage statistics off or on in <strong>Settings &gt; Privacy &gt; Send usage stats</strong>; and delete your account in <strong>Settings &gt; Delete account (at the bottom of Settings)</strong> or by following the instructions at <a href="https://ssalborisoft.net/policies/demonsealed/delete-account/en/">https://ssalborisoft.net/policies/demonsealed/delete-account/en/</a>. For anything else, email <a href="mailto:ssalborisoft@gmail.com">ssalborisoft@gmail.com</a>. We will not treat you differently for exercising any of these rights.</p>
+<p><strong>Usage statistics and your requests.</strong> Analytics data is stored under a random installation ID that is not linked to your account, name, or email, and the App does not show that ID, so we generally cannot tell which records are yours. We do not try to re-identify this data in order to answer a request; instead, you can stop further usage records at any time with the setting above (requests for test settings continue, as described in Section 1.5), and records already sent are deleted automatically within 1 year. If you contact us, we will do what we reasonably can.</p>
 <p><strong>California residents</strong> have the right to know what personal information we collect, use, and disclose; to access and receive a copy; to correct; to delete; to opt out of sale or sharing (we do neither); to limit use of sensitive personal information (we do not use it for such purposes); and not to be discriminated against for exercising these rights. You may use an authorized agent. Because our server accounts have no names, we verify requests by asking for information tied to your account (for example, the sign-in service and its email or display name, or a store order number). We respond within 45 days.</p>
-<p><strong>Categories under California law (past 12 months):</strong> identifiers (account ID, IP address, email if you link Apple/Google); commercial information (purchase records); internet or other electronic network activity (server request logs and update checks). Sources: you, your device, Apple/Google/Kakao/LINE, and our payment processor. Disclosed for business purposes to the service providers listed in Section 3. Birth details stay on your device and are not collected by us.</p>
-<p><strong>Canadian residents</strong> can access and correct their personal information and withdraw consent (subject to legal or contractual limits). <strong>Quebec residents</strong> additionally have the right to data portability, to be informed of automated decision-making (we do not make such decisions), and to de-indexing where applicable. If you are not satisfied with our response, you may contact the Office of the Privacy Commissioner of Canada or, in Quebec, the Commission d&#39;accès à l&#39;information.</p>
+<p><strong>Categories under California law (past 12 months):</strong> identifiers (account ID, random analytics installation ID, IP address, email if you link Apple/Google); commercial information (purchase records); characteristics of protected classifications (age range and gender, sent as usage statistics); internet or other electronic network activity (server request logs, update checks, app usage events, and crash reports); inferences (the &quot;lacking element&quot; of your chart, calculated on your device). Approximate location may be estimated from your IP address by our analytics provider. Sources: you, your device, Apple/Google/Kakao/LINE, and our payment processor. Disclosed for business purposes to the service providers listed in Section 3. Retention periods are in Section 5. Your birth date, time, and place stay on your device and are not collected by us.</p>
+<p><strong>Residents of other U.S. states</strong> (for example, Virginia, Colorado, Connecticut, Texas, Oregon, and others with consumer privacy laws): whether or not those laws apply to us, you may ask us to confirm whether we process your personal data, to access, correct, delete, or receive a portable copy of it, and to opt out of targeted advertising, sale, and profiling that produces legal or similarly significant effects (we do none of these). Email <a href="mailto:ssalborisoft@gmail.com">ssalborisoft@gmail.com</a>; we respond within 45 days. If we decline your request, you may appeal by replying to our answer with the word &quot;Appeal&quot;; we will respond to the appeal within 60 days, and if you are still not satisfied you may contact your state attorney general.</p>
+<p><strong>Canadian residents</strong> can access and correct their personal information and withdraw consent (subject to legal or contractual limits) — for usage statistics, by turning them off in Settings. <strong>Quebec residents</strong> additionally have the right to be informed of the personal information we hold about you, the categories of people within our business who have access to it, how long we keep it, and our privacy officer's contact details; to data portability; to be informed of automated decision-making (we do not make such decisions); and to de-indexing where applicable. Personal information about a minor under 14 may not be collected from that minor without the consent of the person having parental authority or the tutor; this is one reason children under 14 may not use the App themselves (Section 7). We respond to access and correction requests within 30 days. If you are not satisfied with our response, you may contact the Office of the Privacy Commissioner of Canada or, in Quebec, the Commission d'accès à l'information du Québec.</p>
 <h2>7. Children</h2>
-<p>The App is not intended for children under 14. When you start the App, if the birth date entered shows you are under 14, the App stops and does not keep that birth date. We do not knowingly collect personal information from children under 13. If you believe a child has provided us information, contact <a href="mailto:ssalborisoft@gmail.com">ssalborisoft@gmail.com</a> and we will delete it.</p>
+<p>The App is not intended for children under 14, and children under 14 may not use it themselves. We do not knowingly collect personal information from children under 13.</p>
+<ul>
+<li>When you start the App, if the birth date entered belongs to someone under 14, the App asks whose birthday it is. If the answer is that it is the user's own, the App stops. That birth date is kept <strong>only on the device</strong>, solely so the block can lift on the day the user turns 14; it is never sent to us and is erased when the App is deleted.</li>
+<li>A parent or legal guardian may enter the birth details of a child in their care and use the App with that child's chart. In that case the parent or guardian is the user. The child's birth details and the record of the guardian's answer stay on the device, encrypted, like all other birth details. We never receive them. If usage statistics are on, the general values described in Section 1.5 are calculated from the chart in use, so the age range sent will be &quot;under 14&quot; and the gender will be the child's. These values are not linked to any name, account, or contact details; the guardian can turn usage statistics off in Settings.</li>
+<li>If, under a state law such as Texas's, we receive a user's age category or parental-consent status from Apple or Google, we use it only to verify age and consent and to apply age-related protections, we do not share it, and we delete it once verification is complete.</li>
+<li>The App is not directed to children. Usage statistics use a random installation ID only to support the App's internal operations, as described in Section 1.5, and never to contact anyone or to show ads.</li>
+<li>If we learn that a child under 14 has used the App directly, we will promptly delete any information we hold about that child. If you believe a child has provided us information, contact <a href="mailto:ssalborisoft@gmail.com">ssalborisoft@gmail.com</a> and we will delete it.</li>
+</ul>
 <h2>8. Security</h2>
 <p>We encrypt on-device data, use HTTPS in transit, restrict database access so each account can read only its own records, keep administrator keys out of the App, and authenticate payment webhooks. No method is 100% secure.</p>
 <h2>9. Person responsible for privacy</h2>
-<p>Our privacy officer (person in charge of the protection of personal information under Quebec law) is Hangdeuk Cho, Representative, reachable at <a href="mailto:ssalborisoft@gmail.com">ssalborisoft@gmail.com</a>.</p>
+<p>Our privacy officer (person in charge of the protection of personal information under Quebec law, and the person accountable for our compliance under Canadian privacy law) is Hangdeuk Cho, Representative (owner), reachable at <a href="mailto:ssalborisoft@gmail.com">ssalborisoft@gmail.com</a> or at the address in Section 11.</p>
 <h2>10. Changes</h2>
 <p>We will post updates at <a href="https://ssalborisoft.net/policies/demonsealed/privacy/en/">https://ssalborisoft.net/policies/demonsealed/privacy/en/</a> with a new date and give notice in the App at least 7 days before they take effect, or at least 30 days before for material changes.</p>
+<p>This version (posted December 12, 2026) adds usage analytics (Section 1.5), which is a material change, so it takes effect on January 11, 2027, 30 days after posting. If you start using the App for the first time on or after December 12, 2026, it applies to you from the time you start. If you started before December 12, 2026, the previous policy (effective December 2, 2026, <a href="https://ssalborisoft.net/policies/demonsealed/privacy/en/2026-12-02/">https://ssalborisoft.net/policies/demonsealed/privacy/en/2026-12-02/</a>) applies to you until January 10, 2027.</p>
 <h2>11. Contact</h2>
-<p>SsalboriSoft
-12-11, Naegak 1-ro 89beon-gil, Namyangju-si, Gyeonggi-do, Republic of Korea
+<p>SsalboriSoft<br>
+12-11, Naegak 1-ro 89beon-gil, Namyangju-si, Gyeonggi-do, Republic of Korea<br>
 <a href="mailto:ssalborisoft@gmail.com">ssalborisoft@gmail.com</a></p>
 
 </body>
