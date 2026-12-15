@@ -76,6 +76,11 @@ nav{margin-bottom:12px}nav a{margin-right:12px}.old{background:#fff4d6;border:1p
 </thead>
 <tbody>
 <tr>
+<td>One-way hashed values that recognize the device and social account that received the sign-in bonus (no account ID or email address)</td>
+<td>3 years from when recorded</td>
+<td>So the sign-in bonus cannot be claimed again by deleting and recreating an account</td>
+</tr>
+<tr>
 <td>Purchase records (product, transaction ID, price, purchase/refund time)</td>
 <td>5 years</td>
 <td>Required payment-record retention. <strong>We remove your account ID, so the record no longer identifies you.</strong></td>
@@ -99,9 +104,9 @@ nav{margin-bottom:12px}nav a{margin-right:12px}.old{background:#fff4d6;border:1p
 <h2>Usage statistics</h2>
 <p>The app sends usage statistics (screens viewed, missions, fortunes asked, crashes, and an age range, gender, &quot;lacking element,&quot; and whether you entered a birth time, calculated on your device) to PostHog under a random ID created for each installation. They are not linked to your account, name, or email. They are <strong>on by default in South Korea, the United States, and Japan</strong> and <strong>off by default elsewhere, including Canada</strong> (based on your device's region settings); you can turn them on or off at any time in <strong>Settings &gt; Privacy &gt; Send usage stats</strong>.</p>
 <ul>
-<li>When your server account is deleted in the app, the app also starts a new random ID, so later statistics (if still on) are not connected to earlier ones. Reinstalling the app does the same.</li>
+<li>When your server account is deleted in the app, the app also starts a new random ID, so later statistics (if still on) are not connected to earlier ones. Reinstalling the app does the same. Deleting your account does not change the on/off choice for usage statistics that you made on this device.</li>
 <li>Statistics sent before deletion stay with PostHog, not linked to you, for up to 1 year and are then deleted automatically.</li>
-<li>To stop further usage records, turn the setting off. The app still contacts PostHog to receive test settings (see Section 1.5 of the Privacy Policy), even while statistics are off, until you delete the app; deleting the app stops all contact.</li>
+<li>To stop further usage records, turn the setting off. While statistics are off, the app sends nothing to PostHog (see Section 1.5 of the Privacy Policy).</li>
 </ul>
 <p>See Section 1.5 of our <a href="https://ssalborisoft.net/policies/demonsealed/privacy/en/">Privacy Policy</a> for the full list.</p>
 <h2>Good to know</h2>
