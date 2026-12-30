@@ -31,9 +31,9 @@ nav{margin-bottom:12px}nav a{margin-right:12px}.old{background:#fff4d6;border:1p
 <li>Le service que vous avez utilisé pour vous connecter (Apple, Google, Kakao ou LINE) et l'adresse courriel ou le nom d'affichage de ce compte</li>
 <li>Si vous avez fait des achats, un numéro de commande de la boutique (le numéro de commande figurant sur votre reçu Apple, ou le numéro de commande Google Play commençant par « GPA. »)</li>
 </ul>
-<p>Nous utiliserons ces renseignements pour trouver votre compte sur nos serveurs et vérifier la demande. Nous supprimerons ensuite votre compte dans un délai de 30 jours suivant la réception de la demande et vous le confirmerons par courriel. Si ces renseignements ne nous permettent pas de trouver votre compte, nous pourrions vous en demander d'autres. Les renseignements que vous nous transmettez pour la vérification sont supprimés une fois la demande traitée.</p>
+<p>Nous utiliserons ces renseignements pour trouver votre compte sur nos serveurs et vérifier la demande. Nous supprimerons ensuite votre compte dans un délai de 10 jours suivant la réception de la demande et vous le confirmerons par courriel. Si ces renseignements ne nous permettent pas de trouver votre compte, nous pourrions vous en demander d'autres. Les renseignements que vous nous transmettez pour la vérification sont supprimés une fois la demande traitée.</p>
 <blockquote>
-<p>Si vous ne vous êtes jamais connecté et n'avez jamais fait d'achat, nous ne détenons aucun renseignement personnel vous concernant sur nos serveurs. La suppression de l'Application efface aussi tout ce qui est conservé sur votre appareil; aucune demande n'est donc nécessaire. Les statistiques d'utilisation déjà transmises (voir « Statistiques d'utilisation » ci-dessous) ne sont pas liées à vous et sont supprimées automatiquement dans un délai de 1 an.</p>
+<p>Si vous ne vous êtes jamais connecté et n'avez jamais fait ni restauré d'achat, ni entré de code à l'option « Saisir un code » de l'onglet Réglages, vous n'avez aucun compte sur nos serveurs. La suppression de l'Application efface aussi tout ce qui est conservé sur votre appareil; aucune demande n'est donc nécessaire. Les statistiques d'utilisation déjà transmises (voir « Statistiques d'utilisation » ci-dessous) ne sont pas liées à vous et sont supprimées automatiquement dans un délai de 1 an.</p>
 </blockquote>
 <h2>Ce qui est supprimé</h2>
 <table>
@@ -45,16 +45,20 @@ nav{margin-bottom:12px}nav a{margin-right:12px}.old{background:#fff4d6;border:1p
 </thead>
 <tbody>
 <tr>
-<td>Renseignements conservés sur l'appareil : renseignements de naissance, partenaires de compatibilité, journal, prédictions et notes, progression de Kokuyo</td>
+<td>Renseignements conservés sur l'appareil : renseignements de naissance, partenaires de compatibilité, renseignements des prédictions du travail (y compris les personnes et les entreprises ajoutées), journal, prédictions et notes, progression de Kokuyo</td>
 <td>Supprimés immédiatement lorsque vous supprimez votre compte dans l'Application</td>
 </tr>
 <tr>
-<td>Votre compte serveur et les renseignements de connexion associés</td>
+<td>Votre compte serveur, les renseignements de connexion associés et les données de session du compte (comme l'adresse IP et le type d'appareil)</td>
+<td>Supprimés immédiatement</td>
+</tr>
+<tr>
+<td>Historique des prédictions payées avec de l'essence (y compris leur texte intégral et les prédictions du travail), conservé sur notre serveur uniquement là où la conservation dans le compte est offerte (elle ne l'est pas encore au Canada) et si vous l'avez acceptée; marques des prédictions que vous avez supprimées (identifiant de compte, code qui désigne la prédiction et moment de la suppression); registre de l'acceptation de la conservation</td>
 <td>Supprimés immédiatement</td>
 </tr>
 <tr>
 <td>Essence restante (payée et gratuite) et historique d'essence</td>
-<td>Supprimés immédiatement. <strong>L'essence restante ne peut pas être remboursée.</strong></td>
+<td>Supprimés immédiatement. <strong>L'essence restante ne peut pas être remboursée.</strong> Si vous résidez au Québec et résiliez le contrat parce que vous refusez une modification de nos conditions, écrivez-nous avant de supprimer votre compte pour que nous puissions vérifier votre solde et rembourser l'essence payée non utilisée (article 17 des Conditions).</td>
 </tr>
 <tr>
 <td>Connexion « Se connecter avec Apple »</td>
@@ -63,6 +67,10 @@ nav{margin-bottom:12px}nav a{margin-right:12px}.old{background:#fff4d6;border:1p
 <tr>
 <td>Dossier client chez notre fournisseur de traitement des paiements (RevenueCat)</td>
 <td>Suppression demandée</td>
+</tr>
+<tr>
+<td>Connexion Kakao</td>
+<td>Nous dissocions l'Application de votre compte Kakao</td>
 </tr>
 </tbody></table>
 <h2>Ce qui est conservé</h2>
@@ -91,13 +99,18 @@ nav{margin-bottom:12px}nav a{margin-right:12px}.old{background:#fff4d6;border:1p
 <td>Conservation des dossiers de litiges de consommation exigée par la loi</td>
 </tr>
 <tr>
+<td>Registre des interventions du personnel (interventions que nous avons effectuées nous-mêmes sur un compte, comme accorder de l'essence, fusionner des comptes ou en supprimer)</td>
+<td>Durée indéterminée</td>
+<td>Pour vérifier nos interventions et déceler les erreurs et les abus. <strong>Nous retirons votre identifiant de compte lorsque vous supprimez votre compte.</strong></td>
+</tr>
+<tr>
 <td>Copies de sauvegarde du serveur</td>
 <td>Au plus 7 jours</td>
 <td>Les copies de sauvegarde quotidiennes sont supprimées automatiquement à la fin de leur durée de conservation</td>
 </tr>
 <tr>
 <td>Statistiques d'utilisation et rapports de plantage déjà transmis à notre fournisseur d'analyse (PostHog)</td>
-<td>Au plus 1 an</td>
+<td>Au plus 1 an après leur collecte (pour les valeurs de profil, comme la tranche d'âge : 1 an après la dernière transmission)</td>
 <td>Ils sont conservés sous un identifiant d'installation aléatoire, et non sous votre compte; nous ne pouvons donc pas repérer les enregistrements qui vous concernent. Ils sont supprimés automatiquement à la fin de leur durée de conservation</td>
 </tr>
 </tbody></table>

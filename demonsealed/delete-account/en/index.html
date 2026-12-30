@@ -31,9 +31,9 @@ nav{margin-bottom:12px}nav a{margin-right:12px}.old{background:#fff4d6;border:1p
 <li>The service you used to sign in (Apple, Google, Kakao, or LINE) and that account's email address or display name</li>
 <li>If you made purchases, a store order number (the Order ID from your Apple receipt, or the Google Play order number starting with &quot;GPA.&quot;)</li>
 </ul>
-<p>We will use this information to find your account on our servers and verify the request, then delete your account within 30 days of receiving it and confirm by email. If we cannot find your account with the information provided, we may ask for more. Information you send for verification is deleted once the request is complete.</p>
+<p>We will use this information to find your account on our servers and verify the request, then delete your account within 10 days of receiving it and confirm by email. If we cannot find your account with the information provided, we may ask for more. Information you send for verification is deleted once the request is complete.</p>
 <blockquote>
-<p>If you never signed in or made a purchase, we hold no personal data about you on our servers. Deleting the app also deletes everything stored on your device, so no request is needed. Usage statistics already sent (see &quot;Usage statistics&quot; below) are not linked to you and are deleted automatically within 1 year.</p>
+<p>If you have never signed in, made or restored a purchase, or entered a code under &quot;Enter code&quot; in Settings, you have no account on our servers. Deleting the app also deletes everything stored on your device, so no request is needed. Usage statistics already sent (see &quot;Usage statistics&quot; below) are not linked to you and are deleted automatically when their retention period ends.</p>
 </blockquote>
 <h2>What is deleted</h2>
 <table>
@@ -45,16 +45,20 @@ nav{margin-bottom:12px}nav a{margin-right:12px}.old{background:#fff4d6;border:1p
 </thead>
 <tbody>
 <tr>
-<td>On-device data: birth details, compatibility partners, diary, fortunes and memos, Kokuyo's progress</td>
+<td>On-device data: birth details, compatibility partners, work fortune information (including saved people and companies), diary, fortunes and memos, Kokuyo's progress</td>
 <td>Deleted immediately when you delete in the app</td>
 </tr>
 <tr>
-<td>Your server account and linked sign-in details</td>
+<td>Your server account, linked sign-in details, and account session records (such as IP address and device type)</td>
+<td>Deleted immediately</td>
+</tr>
+<tr>
+<td>Records on our server of the fortunes you paid for (including their full text and work fortunes; stored only if you agreed to account storage, which is not yet offered in Canada), markers for fortunes you deleted (account ID, the code that identifies the fortune, and the time you deleted it), and account storage consent records</td>
 <td>Deleted immediately</td>
 </tr>
 <tr>
 <td>Remaining essence (paid and free) and essence history</td>
-<td>Deleted immediately. <strong>Remaining essence cannot be refunded.</strong></td>
+<td>Deleted immediately. <strong>Remaining essence cannot be refunded.</strong> If you live in Quebec and are cancelling because you refuse a change to our Terms, email us before you delete your account so we can check your balance and refund unused paid essence (Section 17 of the Terms).</td>
 </tr>
 <tr>
 <td>Sign in with Apple connection</td>
@@ -63,6 +67,10 @@ nav{margin-bottom:12px}nav a{margin-right:12px}.old{background:#fff4d6;border:1p
 <tr>
 <td>Customer record at our payment processor (RevenueCat)</td>
 <td>Deletion requested</td>
+</tr>
+<tr>
+<td>Kakao sign-in connection</td>
+<td>Disconnected</td>
 </tr>
 </tbody></table>
 <h2>What is kept</h2>
@@ -91,13 +99,18 @@ nav{margin-bottom:12px}nav a{margin-right:12px}.old{background:#fff4d6;border:1p
 <td>Required consumer-dispute records</td>
 </tr>
 <tr>
+<td>Staff action records (actions we took on an account ourselves, such as granting essence or merging or deleting accounts)</td>
+<td>Kept indefinitely</td>
+<td>To check what we did and to catch mistakes and misuse. <strong>We remove your account ID when you delete your account.</strong></td>
+</tr>
+<tr>
 <td>Server backups</td>
 <td>Up to 7 days</td>
 <td>Daily backups are deleted automatically when their retention period ends</td>
 </tr>
 <tr>
 <td>Usage statistics and crash reports already sent to our analytics provider (PostHog)</td>
-<td>Up to 1 year</td>
+<td>1 year from collection (profile values such as age range: 1 year from the last day the app sent usage statistics)</td>
 <td>They are stored under a random installation ID, not your account, so we cannot pick out your records. They are deleted automatically when their retention period ends</td>
 </tr>
 </tbody></table>
@@ -105,7 +118,7 @@ nav{margin-bottom:12px}nav a{margin-right:12px}.old{background:#fff4d6;border:1p
 <p>The app sends usage statistics (screens viewed, missions, fortunes asked, crashes, and an age range, gender, &quot;lacking element,&quot; and whether you entered a birth time, calculated on your device) to PostHog under a random ID created for each installation. They are not linked to your account, name, or email. They are <strong>on by default in South Korea, the United States, and Japan</strong> and <strong>off by default elsewhere, including Canada</strong> (based on your device's region settings); you can turn them on or off at any time in <strong>Settings &gt; Privacy &gt; Send usage stats</strong>.</p>
 <ul>
 <li>When your server account is deleted in the app, the app also starts a new random ID, so later statistics (if still on) are not connected to earlier ones. Reinstalling the app does the same. Deleting your account does not change the on/off choice for usage statistics that you made on this device.</li>
-<li>Statistics sent before deletion stay with PostHog, not linked to you, for up to 1 year and are then deleted automatically.</li>
+<li>Statistics sent before deletion stay with PostHog, not linked to you, for the period shown under &quot;What is kept&quot; and are then deleted automatically.</li>
 <li>To stop further usage records, turn the setting off. While statistics are off, the app sends nothing to PostHog (see Section 1.5 of the Privacy Policy).</li>
 </ul>
 <p>See Section 1.5 of our <a href="https://ssalborisoft.net/policies/demonsealed/privacy/en/">Privacy Policy</a> for the full list.</p>
